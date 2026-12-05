@@ -4,7 +4,7 @@
 
 Proyecto académico de Análisis y Desarrollo de Software (ADSO), ficha 3231252. Plataforma web para gestionar citas, agendas médicas, cuentas e historias clínicas con interfaces diferenciadas por rol.
 
-**Código ejecutable:** [PUG_TRANSFER](../../tree/PUG_TRANSFER) · **Historias de usuario:** [Issues](../../issues) · **Origen:** [ADSO001](https://github.com/ADSO001/ADSO_3231252_001)
+**Código ejecutable:** [PUG_TRANSFER](https://github.com/felipxcomarin/ADSO_3231252_001/tree/PUG_TRANSFER) · **Historias de usuario:** [Issues](https://github.com/felipxcomarin/ADSO_3231252_001/issues) · **Origen:** [ADSO001](https://github.com/ADSO001/ADSO_3231252_001)
 
 ## Funcionalidades
 
@@ -45,6 +45,8 @@ flowchart LR
 ```
 
 ## Centro de documentación
+
+[Wiki de GitHub](https://github.com/felipxcomarin/ADSO_3231252_001/wiki) · [Documentación versionada](docs/wiki/Home.md) · [Guía de publicación](docs/WIKI-PUBLISHING.md)
 
 | Documento | Contenido |
 | --- | --- |
